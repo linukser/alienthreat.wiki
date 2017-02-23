@@ -17,4 +17,5 @@ To install numpy run:
 sudo apt-get install numpy
 
 To run the game run:
+chmod +x at
 ./at
