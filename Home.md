@@ -7,8 +7,8 @@ To control your player use arrow keys and a, s, d, f, v keys to fire weapons.
 The game is designed to run on Linux, but since it is written in python it can theoretically work also on other systems. To run the game you need python2.7, pygame, and numpy.
 
 Example of libraries installation for and Ubuntu/Debian:
-To install python run:
-sudo apt-get install python
+To install python2.7 run:
+sudo apt-get install python2.7
 
 To install pygame run:
 sudo apt-get install pygame
